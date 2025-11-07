@@ -1,0 +1,45 @@
+body {
+    background: radial-gradient(circle at 30% 30%, #00fff0 0%, #007b88 30%, #002b36 100%);
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+
+.navbar-brand span {
+    color: #007bff;
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+}
+
+.welcome-card {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(4px);
+}
+
+.card h4 {
+    font-weight: 600;
+}
+
+.btn-custom {
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+    padding: 20px 0;
+}
